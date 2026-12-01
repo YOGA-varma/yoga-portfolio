@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K Yoga Prasanna Varma | AI/ML Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fa;--surface:#fff;--ink:#14213d;--muted:#55607a;--line:#d9dfeb;--accent:#2f5bff;--accent-ink:#fff;--tint:#e8edff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10162a;--surface:#182040;--ink:#eef1fa;--muted:#a3adc7;--line:#2a3560;--accent:#7b97ff;--accent-ink:#10162a;--tint:#222c58}}
+:root[data-theme="dark"]{--bg:#10162a;--surface:#182040;--ink:#eef1fa;--muted:#a3adc7;--line:#2a3560;--accent:#7b97ff;--accent-ink:#10162a;--tint:#222c58}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;gap:16px}
+nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:18px}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav ul a{color:var(--muted);text-decoration:none;font-size:15px;white-space:nowrap}
+nav ul a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;padding:72px 0 64px}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;letter-spacing:-.03em}
+.role{font-family:"Bricolage Grotesque",sans-serif;font-size:22px;font-weight:500;margin:18px 0 14px;color:var(--accent)}
+.hero p{max-width:52ch;color:var(--muted);margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:500;text-decoration:none;border:1.5px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}
+.btn.s{color:var(--accent)}
+.btn:hover{transform:translateY(-1px)}
+.graph{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 16px 10px}
+.graph svg{width:100%;height:auto;display:block}
+.graph figcaption{font-size:14px;color:var(--muted);padding:6px 4px 8px}
+.pill{fill:var(--tint);stroke:var(--line)}
+.gt{font:500 13px "IBM Plex Sans",sans-serif;fill:var(--ink)}
+.edge{stroke:var(--accent);stroke-width:1.6;fill:none;stroke-dasharray:5 6;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+.hub{fill:var(--accent)}
+.hubt{font:700 13px "Bricolage Grotesque",sans-serif;fill:var(--accent-ink)}
+.out{fill:var(--ink)}
+.outt{font:500 13px "IBM Plex Sans",sans-serif;fill:var(--bg)}
+@media (prefers-reduced-motion:reduce){.edge{animation:none}html{scroll-behavior:auto}}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(30px,4vw,42px);margin-bottom:30px;letter-spacing:-.02em}
+.proj{display:grid;grid-template-columns:260px 1fr;gap:12px 40px;padding:28px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.proj h3{font-size:24px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{background:var(--tint);color:var(--ink);font-size:13px;padding:2px 10px;border-radius:99px}
+.proj ul{margin:0 0 12px;padding-left:20px;color:var(--muted)}
+.proj li{margin-bottom:6px}
+.stat{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:15px;margin:0 0 12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.item h3{font-size:22px;margin-bottom:4px}
+.item .sub{color:var(--accent);font-weight:500;margin:0 0 10px}
+.item p,.item li{color:var(--muted);margin:0 0 6px}
+.item ul{padding-left:20px;margin:0}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:14px 40px}
+.skills dt{font-family:"Bricolage Grotesque",sans-serif;font-weight:700}
+.skills dd{margin:0;color:var(--muted)}
+.certs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.certs li{padding:14px 0;border-bottom:1px solid var(--line)}
+.certs b{display:block;font-weight:500}
+.certs span{color:var(--muted);font-size:15px}
+.contact p{max-width:50ch;color:var(--muted);margin:0 0 24px}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:820px){.hero,.two,.proj,.skills,.certs{grid-template-columns:1fr}.hero{padding-top:44px}nav b{display:none}}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;z-index:-1;inset:-40px -10% auto auto;width:520px;height:520px;background:radial-gradient(circle,var(--accent) 0,transparent 65%);opacity:.18;filter:blur(30px)}
+.caret{display:inline-block;width:2px;height:1em;background:var(--accent);margin-left:3px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tog{background:none;border:1px solid var(--line);color:var(--ink);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:17px;flex:none}
+.tog:hover{border-color:var(--accent)}
+.proj{transition:background .2s;margin:0 -20px;padding-left:20px;padding-right:20px;border-radius:12px}
+.proj:hover{background:var(--surface)}
+.certs li{transition:padding-left .2s}.certs li:hover{padding-left:8px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+form{display:grid;gap:14px;max-width:520px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,textarea{font:inherit;padding:12px 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+input:focus,textarea:focus{outline:3px solid var(--accent);outline-offset:1px}
+form button{justify-self:start;cursor:pointer;font:inherit;font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.caret{animation:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Yoga Varma</b>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Contact</a></li></ul><button class="tog" id="tog" aria-label="Switch light or dark theme">◐</button></div></nav>
+
+<main>
+<header class="wrap hero">
+<div>
+<h1>K Yoga Prasanna Varma</h1>
+<div class="role"><span id="typed">AI/ML Engineer</span><span class="caret" aria-hidden="true"></span></div>
+<p>I build machine learning, NLP and multi-agent AI systems, from LangGraph workflows to secure FastAPI backends. I like turning LLMs and data into tools people can actually use.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn s" href="#contact">Get in touch</a></div>
+</div>
+<figure class="graph" style="margin:0">
+<svg viewBox="0 0 460 320" role="img" aria-label="Diagram: five specialist agents feed a LangGraph coordinator that produces an investment recommendation">
+<g>
+<path class="edge" d="M140 32C200 32 200 156 212 156"/><path class="edge" d="M140 94C190 94 195 156 212 156"/><path class="edge" d="M140 156H212"/><path class="edge" d="M140 218C190 218 195 156 212 156"/><path class="edge" d="M140 280C200 280 200 156 212 156"/>
+<path class="edge" d="M288 156H320"/>
+</g>
+<g>
+<rect class="pill" x="0" y="14" width="140" height="36" rx="18"/><text class="gt" x="70" y="37" text-anchor="middle">Financial news</text>
+<rect class="pill" x="0" y="76" width="140" height="36" rx="18"/><text class="gt" x="70" y="99" text-anchor="middle">Technical analysis</text>
+<rect class="pill" x="0" y="138" width="140" height="36" rx="18"/><text class="gt" x="70" y="161" text-anchor="middle">Fundamentals</text>
+<rect class="pill" x="0" y="200" width="140" height="36" rx="18"/><text class="gt" x="70" y="223" text-anchor="middle">Market sentiment</text>
+<rect class="pill" x="0" y="262" width="140" height="36" rx="18"/><text class="gt" x="70" y="285" text-anchor="middle">Risk assessment</text>
+</g>
+<circle class="hub" cx="250" cy="156" r="38"/><text class="hubt" x="250" y="160" text-anchor="middle">LangGraph</text>
+<rect class="out" x="320" y="136" width="140" height="40" rx="10"/><text class="outt" x="390" y="161" text-anchor="middle">Recommendation</text>
+</svg>
+<figcaption>How my stock intelligence project passes work between agents.</figcaption>
+</figure>
+</header>
+
+<section id="projects"><div class="wrap"><h2>Projects</h2>
+<article class="proj"><div><h3>Multi-Agent AI Stock Market Intelligence System</h3>
+<div class="tags"><span>Python</span><span>LangChain</span><span>LangGraph</span><span>FastAPI</span><span>RAG</span><span>LLMs</span></div></div>
+<div><ul><li>Built backend components for a multi-agent system that analyses financial information and produces structured stock market insights.</li>
+<li>Designed specialist agents for news, technical analysis, fundamentals, sentiment, risk and investment recommendations.</li>
+<li>Coordinated agent workflows with LangGraph and integrated LLM processing with LangChain.</li>
+<li>Used RAG concepts to retrieve information from financial documents.</li>
+<li>Added API endpoints with JWT authentication for secure access.</li></ul>
+<a href="https://github.com/YOGA-varma?tab=repositories">View on GitHub</a></div></article>
+
+<article class="proj"><div><h3>EEG-Based Detection of Traumatic Brain Injury</h3>
+<div class="tags"><span>Python</span><span>TensorFlow</span><span>EEGNet</span><span>XGBoost</span><span>Scikit-learn</span></div></div>
+<div><p class="stat">About 96% accuracy in the reported results</p>
+<ul><li>Built a hybrid pipeline for detecting traumatic brain injury from EEG signals.</li>
+<li>Used EEGNet to extract features and XGBoost for the final classification.</li>
+<li>Evaluated the model with standard classification metrics.</li></ul>
+<a href="https://github.com/YOGA-varma?tab=repositories">View on GitHub</a></div></article>
+
+<article class="proj"><div><h3>Netflix Content Analysis and Machine Learning</h3>
+<div class="tags"><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>TF-IDF</span><span>K-Means</span></div></div>
+<div><p class="stat">8,790 titles analysed</p>
+<ul><li>Explored content types, ratings, release years, countries and genres.</li>
+<li>Turned text into features with TF-IDF and compared Decision Tree and Random Forest classifiers.</li>
+<li>Grouped titles with K-Means clustering to surface patterns in the catalog.</li></ul>
+<a href="https://github.com/YOGA-varma?tab=repositories">View on GitHub</a></div></article>
+</div></section>
+
+<section id="experience"><div class="wrap"><h2>Experience</h2>
+<div class="item"><h3>Data Analyst Intern, Cybersecurity Data</h3>
+<p class="sub">Chennai Petroleum Corporation Limited (CPCL)</p>
+<ul><li>Organised, reviewed and maintained operational and security-related datasets.</li>
+<li>Prepared and analysed data to find patterns and discrepancies for reporting.</li>
+<li>Kept documentation accurate and supported report preparation.</li></ul></div>
+</div></section>
+
+<section id="education"><div class="wrap"><h2>Education</h2>
+<div class="item"><h3>B.Tech in Computer Science and Engineering (Big Data Analytics)</h3>
+<p class="sub">SRM Institute of Science and Technology, Chennai</p>
+<p>CGPA 8.14 / 10</p></div>
+</div></section>
+
+<section id="skills"><div class="wrap"><h2>Skills</h2>
+<dl class="skills">
+<dt>Programming</dt><dd>Python, SQL, Java</dd>
+<dt>Machine learning</dt><dd>Deep Learning, NLP, Feature Engineering, Model Evaluation, Scikit-learn, TensorFlow</dd>
+<dt>Generative AI</dt><dd>LLMs, RAG, LangChain, LangGraph, Prompt Engineering, Multi-Agent Systems</dd>
+<dt>Data science</dt><dd>Pandas, NumPy, Data Cleaning, Exploratory Data Analysis, TF-IDF, K-Means Clustering</dd>
+<dt>Development</dt><dd>FastAPI, Django, REST APIs, JWT, Git and GitHub, Linux, VS Code, PostgreSQL, MySQL</dd>
+</dl></div></section>
+
+<section id="certifications"><div class="wrap"><h2>Certifications</h2>
+<ul class="certs">
+<li><b>AI Fluency: Framework and Foundations</b><span>Anthropic</span></li>
+<li><b>Fundamentals of AI Engineering: Principles and Practical Applications</b><span>LinkedIn Learning, July 2026</span></li>
+<li><b>Applied Machine Learning: Algorithms</b><span>LinkedIn Learning, July 2026</span></li>
+<li><b>Natural Language Processing and Text Mining for Beginners</b><span>Simplilearn, April 2025</span></li>
+<li><b>Project Management 101</b><span>Simplilearn, April 2025</span></li>
+<li><b>Nestlé E-learning 2026: Resilience</b><span>Nestlé Nesternship</span></li>
+</ul></div></section>
+
+<section id="contact" class="contact"><div class="wrap"><h2>Contact</h2>
+<p>I’m open to AI/ML internships and entry-level roles. Send a message and it opens in your email app, addressed to me.</p>
+<form id="cf">
+<label>Your name<input name="n" required autocomplete="name"></label>
+<label>Your email<input name="e" type="email" required autocomplete="email"></label>
+<label>Message<textarea name="m" rows="5" required></textarea></label>
+<button class="btn p" type="submit">Send message</button>
+</form>
+<div class="links"><a class="btn s" href="https://www.linkedin.com/in/yogaprasannavarmak/">LinkedIn</a>
+<a class="btn s" href="https://github.com/YOGA-varma?tab=repositories">GitHub</a></div></div></section>
+</main>
+<footer><div class="wrap">K Yoga Prasanna Varma, Chennai, Tamil Nadu</div></footer>
+<script>
+(function(){
+var root=document.documentElement,tog=document.getElementById("tog");
+try{var t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(e){}
+tog.onclick=function(){
+ var cur=root.dataset.theme||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");
+ var nx=cur==="dark"?"light":"dark";root.dataset.theme=nx;
+ try{localStorage.setItem("theme",nx)}catch(e){}
+};
+var roles=["AI/ML Engineer","Generative AI Developer","NLP Enthusiast","Multi-Agent Systems Builder"],el=document.getElementById("typed");
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+ var i=0,j=roles[0].length,del=true;
+ (function tick(){
+  var w=roles[i];
+  if(del){j--;if(j<0){del=false;i=(i+1)%roles.length;j=0}}else{j++;if(j>roles[i].length){del=true;j=roles[i].length;el.textContent=roles[i];return setTimeout(tick,1800)}}
+  el.textContent=roles[i].slice(0,Math.max(j,0))||"\u00a0";
+  setTimeout(tick,del?35:70);
+ })();
+}
+var items=document.querySelectorAll("section .wrap,.proj");
+items.forEach(function(x){x.classList.add("reveal")});
+if("IntersectionObserver" in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
+ items.forEach(function(x){io.observe(x)});
+}else items.forEach(function(x){x.classList.add("in")});
+document.getElementById("cf").onsubmit=function(ev){
+ ev.preventDefault();var f=ev.target;
+ var body="Hi Yoga,\n\n"+f.m.value+"\n\nFrom: "+f.n.value+" ("+f.e.value+")";
+ location.href="mailto:yogavarma7@gmail.com?subject="+encodeURIComponent("Portfolio message from "+f.n.value)+"&body="+encodeURIComponent(body);
+};
+})();
+</script>
+</body>
+</html>
